@@ -1,0 +1,103 @@
+2026-11-27 20:57:01,353 - INFO - Server started
+2026-11-27 20:59:15,378 - INFO - Connection from ('127.0.0.1', 62062)
+2026-11-27 20:59:15,555 - INFO - MFA authentication successful
+2026-11-27 21:00:37,822 - INFO - Connection from ('127.0.0.1', 20414)
+2026-11-27 21:00:37,974 - WARNING - MFA authentication failed
+2026-11-27 21:01:50,227 - INFO - Connection from ('127.0.0.1', 17588)
+2026-11-27 21:01:50,420 - WARNING - MFA authentication failed
+2026-11-27 21:02:43,825 - INFO - Server stopped
+2026-11-27 21:06:13,503 - INFO - Secure server started
+2026-11-27 21:08:18,487 - INFO - Connection from ('127.0.0.1', 4173)
+2026-11-27 21:08:18,696 - WARNING - MFA authentication failed
+2026-11-27 21:08:53,912 - INFO - Connection from ('127.0.0.1', 4182)
+2026-11-27 21:08:54,068 - INFO - MFA authentication successful
+2026-11-27 21:08:54,071 - INFO - Evidence received. SHA-256: e69979d4371bb4417948f13893e5a1d69cde2848cdd8328881cfbe4719e3831a
+2026-11-27 21:10:42,217 - INFO - Connection from ('127.0.0.1', 61786)
+2026-11-27 21:10:42,236 - INFO - Connection closed or interrupted
+2026-11-27 21:11:45,069 - INFO - Connection from ('127.0.0.1', 1890)
+2026-11-27 21:11:45,084 - INFO - Connection closed or interrupted
+2026-11-27 21:12:21,303 - INFO - Server stopped
+2026-11-27 21:16:55,821 - INFO - Secure server started
+2026-11-27 21:17:42,605 - INFO - Connection from ('127.0.0.1', 59540)
+2026-11-27 21:17:42,773 - WARNING - MFA authentication failed
+2026-11-27 21:18:26,893 - INFO - Connection from ('127.0.0.1', 64560)
+2026-11-27 21:18:27,046 - WARNING - MFA authentication failed
+2026-11-27 21:19:46,190 - INFO - Connection from ('127.0.0.1', 10914)
+2026-11-27 21:19:46,339 - WARNING - MFA authentication failed
+2026-11-27 21:20:52,151 - INFO - Connection from ('127.0.0.1', 65253)
+2026-11-27 21:20:52,172 - WARNING - Unauthorized request
+2026-11-27 21:25:10,172 - INFO - Connection from ('127.0.0.1', 28428)
+2026-11-27 21:25:10,319 - INFO - MFA authentication successful
+2026-11-27 21:25:10,322 - INFO - Evidence received. SHA-256: e69979d4371bb4417948f13893e5a1d69cde2848cdd8328881cfbe4719e3831a
+2026-11-27 21:26:05,818 - INFO - Connection from ('127.0.0.1', 56963)
+2026-11-27 21:26:05,967 - WARNING - MFA authentication failed
+2026-11-27 21:29:40,828 - INFO - Connection from ('127.0.0.1', 15438)
+2026-11-27 21:29:40,991 - WARNING - MFA authentication failed
+2026-11-27 21:30:12,371 - INFO - Connection from ('127.0.0.1', 15443)
+2026-11-27 21:30:12,546 - INFO - MFA authentication successful
+2026-11-27 21:30:12,548 - WARNING - Invalid encrypted payload
+2026-11-27 21:32:08,479 - INFO - Connection from ('127.0.0.1', 59807)
+2026-11-27 21:32:08,647 - WARNING - MFA authentication failed
+2026-11-27 21:32:31,637 - INFO - Connection from ('127.0.0.1', 59810)
+2026-11-27 21:32:31,794 - WARNING - MFA authentication failed
+2026-11-27 21:33:07,624 - INFO - Connection from ('127.0.0.1', 59817)
+2026-11-27 21:33:07,783 - INFO - MFA authentication successful
+2026-11-27 21:33:07,784 - INFO - Connection closed or interrupted
+2026-11-27 21:33:07,784 - INFO - Connection from ('127.0.0.1', 59818)
+2026-11-27 21:33:07,805 - INFO - Connection closed or interrupted
+2026-11-27 21:34:32,751 - INFO - Connection from ('127.0.0.1', 41549)
+2026-11-27 21:34:32,753 - INFO - Connection closed or interrupted
+2026-11-27 21:34:43,404 - INFO - Connection from ('127.0.0.1', 41553)
+2026-11-27 21:34:43,553 - INFO - MFA authentication successful
+2026-11-27 21:34:43,555 - INFO - Evidence received. SHA-256: e69979d4371bb4417948f13893e5a1d69cde2848cdd8328881cfbe4719e3831a
+2026-11-27 21:38:46,889 - INFO - Connection from ('127.0.0.1', 31791)
+2026-11-27 21:38:47,056 - INFO - MFA authentication successful
+2026-11-27 21:38:47,058 - INFO - Evidence received. SHA-256: e69979d4371bb4417948f13893e5a1d69cde2848cdd8328881cfbe4719e3831a
+2026-11-27 21:39:34,403 - INFO - Server stopped
+2026-11-27 21:47:43,591 - INFO - Secure server started
+2026-11-27 21:48:24,174 - INFO - Connection from ('127.0.0.1', 16006)
+2026-11-27 21:48:24,327 - INFO - MFA authentication successful
+2026-11-27 21:48:24,328 - INFO - Connection closed or interrupted
+2026-11-27 21:48:24,328 - INFO - Connection from ('127.0.0.1', 16007)
+2026-11-27 21:48:24,471 - INFO - MFA authentication successful
+2026-11-27 21:48:24,472 - INFO - Connection closed or interrupted
+2026-11-27 21:51:36,824 - INFO - Server stopped
+2026-11-27 21:51:53,196 - INFO - Secure server started
+2026-11-27 21:52:19,803 - INFO - Connection from ('127.0.0.1', 39123)
+2026-11-27 21:52:19,956 - INFO - MFA authentication successful
+2026-11-27 21:52:19,956 - INFO - Connection closed or interrupted
+2026-11-27 21:52:19,957 - INFO - Connection from ('127.0.0.1', 39124)
+2026-11-27 21:52:20,116 - WARNING - MFA authentication failed
+2026-11-27 21:54:55,848 - INFO - Connection from ('127.0.0.1', 25954)
+2026-11-27 21:54:55,861 - WARNING - Invalid encrypted payload
+2026-11-27 21:58:40,053 - INFO - Connection from ('127.0.0.1', 25028)
+2026-11-27 21:58:40,222 - INFO - MFA authentication successful
+2026-11-27 21:58:40,225 - INFO - Evidence received. SHA-256: e69979d4371bb4417948f13893e5a1d69cde2848cdd8328881cfbe4719e3831a
+2026-11-27 22:01:40,347 - INFO - Connection from ('127.0.0.1', 62074)
+2026-11-27 22:01:40,348 - INFO - Connection closed or interrupted
+2026-11-27 22:01:54,428 - INFO - Connection from ('127.0.0.1', 62083)
+2026-11-27 22:01:54,429 - INFO - Connection closed or interrupted
+2026-11-27 22:02:22,082 - INFO - Connection from ('127.0.0.1', 62089)
+2026-11-27 22:02:22,254 - INFO - MFA authentication successful
+2026-11-27 22:02:22,257 - INFO - Evidence received. SHA-256: e69979d4371bb4417948f13893e5a1d69cde2848cdd8328881cfbe4719e3831a
+2026-11-27 22:06:13,125 - INFO - Connection from ('127.0.0.1', 44670)
+2026-11-27 22:06:13,140 - INFO - Connection closed or interrupted
+2026-11-27 22:07:13,252 - INFO - Connection from ('127.0.0.1', 61292)
+2026-11-27 22:07:13,411 - INFO - MFA authentication successful
+2026-11-27 22:07:13,414 - INFO - Evidence received. SHA-256: e69979d4371bb4417948f13893e5a1d69cde2848cdd8328881cfbe4719e3831a
+2026-11-27 22:08:01,700 - INFO - Server stopped
+2026-11-27 22:08:50,624 - INFO - Secure server started
+2026-11-27 22:09:24,005 - INFO - Connection from ('127.0.0.1', 62112)
+2026-11-27 22:09:24,009 - INFO - Connection closed or interrupted
+2026-11-27 22:09:39,461 - INFO - Connection from ('127.0.0.1', 51704)
+2026-11-27 22:09:39,615 - WARNING - MFA authentication failed
+2026-11-27 22:09:57,455 - INFO - Connection from ('127.0.0.1', 51713)
+2026-11-27 22:09:57,470 - INFO - Connection closed or interrupted
+2026-11-27 22:10:12,477 - INFO - Connection from ('127.0.0.1', 51718)
+2026-11-27 22:10:12,622 - INFO - MFA authentication successful
+2026-11-27 22:10:12,624 - INFO - Evidence received. SHA-256: e69979d4371bb4417948f13893e5a1d69cde2848cdd8328881cfbe4719e3831a
+2026-11-27 22:12:47,666 - INFO - Connection from ('127.0.0.1', 30719)
+2026-11-27 22:12:47,683 - INFO - Connection closed or interrupted
+2026-11-27 22:13:12,155 - INFO - Connection from ('127.0.0.1', 30726)
+2026-11-27 22:13:12,315 - INFO - MFA authentication successful
+2026-11-27 22:13:12,318 - INFO - Evidence received. SHA-256: e69979d4371bb4417948f13893e5a1d69cde2848cdd8328881cfbe4719e3831a

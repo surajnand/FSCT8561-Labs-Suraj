@@ -1,0 +1,17 @@
+
+# Python environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Authentication credentials
+credentials.json
+authenticator.key
+encryption.key
+*.key
+.env
+
+# Temporary files
+*.tmp
+*.bak
